@@ -298,6 +298,25 @@
       "1789412823839": "1787591480296",
       "1789412874197": "1788892354711",
       "1790850935045": "1788892014357"
+    },
+    "2026-12-09": {
+      "1787591147398": "1788892050327",
+      "1787591177382": "1790850935045",
+      "1787591480296": "1789412823839",
+      "1787591502140": "1788891752228",
+      "1788891752228": "1787591502140",
+      "1788891788280": "1787591147398",
+      "1788891942118": "1788892119915",
+      "1788892014357": "1787591480296",
+      "1788892050327": "1788892014357",
+      "1788892119915": "1787591177382",
+      "1788892162955": "1788892302877",
+      "1788892302877": "1788891942118",
+      "1788892354711": "1789412750303",
+      "1789412750303": "1788892354711",
+      "1789412823839": "1789412874197",
+      "1789412874197": "1788892162955",
+      "1790850935045": "1788891788280"
     }
   },
   "catequesisNotes": {
@@ -356,7 +375,8 @@
   "katUnlocked": {},
   "vivUnlocked": {
     "1": true,
-    "2": true
+    "2": true,
+    "3": true
   },
   "miesUnlocked": {
     "1": true,
@@ -380,6 +400,10 @@
       },
       "2": {
         "ref": "Romanos 1,7 · 5,5\n«A todos los que estáis en Roma, amados de Dios, llamados a ser santos: Gracia y paz a vosotros, de Dios nuestro Padre y del Señor Jesucristo»\n\n«Y la esperanza no avergüenza; porque el amor de Dios ha sido derramado en nuestros corazones por el Espíritu Santo que nos fue dado»\n"
+      },
+      "3": {
+        "synthesis": "La tercera gran palabra de Pablo sobre el amor de Dios es la más existencial, la que nos devuelve a la vida cotidiana y a su aspecto más realista: el sufrimiento. Tras el saludo inicial y el anuncio del amor derramado en el corazón, el Apóstol da un paso más, hasta la afirmación más rotunda de toda la carta: ni la angustia, ni la persecución, ni el hambre, ni el peligro, ni la espada, ni la muerte, ni la vida, ni nada de lo presente o futuro puede separarnos del amor de Dios manifestado en Cristo Jesús (Rm 8,35-39).\n\nEspacio para Compartir \n\nPablo no habla en abstracto: repasa mentalmente los peligros que él mismo ha padecido —la cárcel, los naufragios, las persecuciones (cfr. 2 Co 11,23ss)— y constata, uno por uno, que ninguno resiste ante el pensamiento del amor de Dios; lo que antes parecía insuperable se revela, a esa luz, de poca monta. Con ello nos ofrece un método muy concreto para nuestra propia existencia: observar la vida tal como es, desvelar los miedos que anidan en ella, la tristeza, la amenaza, ese complejo o defecto que no nos deja aceptarnos, y confrontarlo todo, sin excepción, con la certeza inquebrantable de que Dios nos ama. \n\nEspacio para Compartir \n\nEs significativo que la lista de Pablo incluya también realidades cósmicas y espirituales —ángeles, poderes, alturas, abismos—, como si quisiera cerrar cualquier resquicio por el que pudiera colarse la duda: ni siquiera lo desconocido, lo que escapa a nuestro control o comprensión, tiene poder para apartarnos de ese amor. San Pablo no pretende negar la realidad del sufrimiento ni minimizar el peso real de la angustia; al contrario, la nombra explícitamente, una por una, para mostrar que precisamente ahí, en el corazón mismo de la prueba, el amor de Dios se demuestra más fuerte que cualquier adversidad, no a pesar del sufrimiento sino atravesándolo con nosotros.",
+        "dynamic": ""
       }
     },
     "fuerza": {}
@@ -387,51 +411,51 @@
   "notes": [],
   "peticiones": [
     {
-      "id": "1794740727161",
-      "text": "Señor, abre nuestros ojos para reconocerte en las personas que sufren, están solas o necesitan nuestra ayuda.",
-      "date": "2026-11-15T11:05:27.161Z"
+      "id": "1796989018506",
+      "text": "Señor, enséñanos, como a María, a escuchar tu Palabra con un corazón abierto y disponible.",
+      "date": "2026-12-11T11:36:58.506Z"
     },
     {
-      "id": "1794740739651",
-      "text": "Señor, líbranos de la indiferencia y del egoísmo, y danos un corazón sensible ante las necesidades de los demás.",
-      "date": "2026-11-15T11:05:39.651Z"
+      "id": "1796989036640",
+      "text": "Señor, ayúdanos a confiar en ti cuando no comprendemos lo que sucede y sentimos miedo ante lo desconocido.",
+      "date": "2026-12-11T11:37:16.640Z"
     },
     {
-      "id": "1794740754211",
-      "text": "Señor, haz de nuestra comunidad un lugar de acogida, servicio y fraternidad, donde nadie se sienta solo y sepamos cuidar unos de otros.",
-      "date": "2026-11-15T11:05:54.211Z"
+      "id": "1796989052904",
+      "text": "Espíritu Santo, ven a nuestra vida, transforma nuestro corazón y danos la sencillez y la valentía de María para decir cada día: «Hágase en mí según tu palabra».",
+      "date": "2026-12-11T11:37:32.904Z"
     }
   ],
   "readings": {
     "primera": {
-      "text": "Lectura de la profecía de Ezequiel 34, 11-12. 15-17\nEsto dice el Señor Dios:\n«Yo mismo buscaré mi rebaño\ny lo cuidaré.\nComo cuida un pastor de su grey dispersa,\nasí cuidaré yo de mi rebaño\ny lo libraré,\nsacándolo de los lugares por donde se había dispersado\nun día de oscuros nubarrones.\nYo mismo apacentaré mis ovejas\ny las haré reposar\n—oráculo del Señor Dios—.\nBuscaré la oveja perdida,\nrecogeré a la descarriada;\nvendaré a las heridas;\nfortaleceré a la enferma;\npero a la que está fuerte y robusta la guardaré:\nla apacentaré con justicia».\nEn cuanto a vosotros, mi rebaño,\nesto dice el Señor Dios:\n«Yo voy a juzgar entre oveja y oveja,\nentre carnero y macho cabrío».",
+      "text": "Lectura del segundo libro de Samuel 7,1-5.8b-12.14a.16\nCuando el rey David se asentó en su casa y el Señor le hubo dado reposo de todos sus enemigos de alrededor, dijo al profeta Natán:\n«Mira, yo habito en una casa de cedro, mientras el Arca de Dios habita en una tienda».\nNatán dijo al rey:\n«Ve y haz lo que desea tu corazón, pues el Señor está contigo».\nAquella noche vino esta palabra del Señor a Natán:\n«Ve y habla a mi siervo David: “Así dice el Señor: ¿Tú me vas a construir una casa para morada mía?\nYo te tomé del pastizal, de andar tras el rebaño, para que fueras jefe de mi pueblo Israel. He estado a tu lado por donde quiera que has ido, he suprimido a todos tus enemigos ante ti y te he hecho tan famoso como los grandes de la tierra. Dispondré un lugar para mi pueblo Israel y lo plantaré para que resida en él sin que lo inquieten, ni le hagan más daño los malvados, como antaño, cuando nombraba jueces sobre mi pueblo Israel. A ti te he dado reposo de todos tus enemigos. Pues bien, el Señor te anuncia que te va a edificar una casa.\nEn efecto, cuando se cumplan tus días y reposes con tus padres, yo suscitaré descendencia tuya después de ti. Al que salga de tus entrañas le afirmaré su reino. Yo seré para él un padre y él será para mí un hijo.\nTu casa y tu reino se mantendrán siempre firmes ante mí, tu trono durará para siempre”».",
       "ref": ""
     },
     "segunda": {
-      "text": "Lectura de la primera carta del apóstol san Pablo a los Corintios 15, 20-26. 28\nHermanos:\nCristo ha resucitado de entre los muertos y es primicia de los que han muerto.\nSi por un hombre vino la muerte, por un hombre vino la resurrección. Pues lo mismo que en Adán mueren todos, así en Cristo todos serán vivificados.\nPero cada uno en su puesto: primero Cristo, como primicia; después todos los que son de Cristo, en su venida; después el final, cuando Cristo entregue el reino a Dios Padre, cuando haya aniquilado todo principado, poder y fuerza.\nPues Cristo tiene que reinar hasta que ponga a todos sus enemigos bajo sus pies. El último enemigo en ser destruido será la muerte.\nCuando le haya sometido todo, entonces también el mismo Hijo se someterá al que se lo había sometido todo.\nAsí Dios será todo en todos.",
+      "text": "Lectura de la carta del apóstol san Pablo a los Romanos 16, 25-27\nHermanos:\nAl que puede consolidaros según mi Evangelio y el mensaje de Jesucristo que proclamo, conforme a la revelación del misterio mantenido en secreto durante siglos eternos y manifestado ahora mediante las Escrituras proféticas, dado a conocer según disposición del Dios eterno para que todas las gentes llegaran a la obediencia de la fe; a Dios, único Sabio, por Jesucristo, la gloria por los siglos de los siglos. Amén.",
       "ref": ""
     },
     "salmo": {
-      "text": "Salmo 22, 1-3a. 3b-4. 5. 6 R/. El Señor es mi pastor, nada me falta.\nEl Señor es mi pastor, nada me falta:\nen verdes praderas me hace recostar. R/.\n\nMe conduce hacia fuentes tranquilas\ny repara mis fuerzas;\nme guía por el sendero justo,\npor el honor de su nombre. R/.\n\nPreparas una mesa ante mí,\nenfrente de mis enemigos;\nme unges la cabeza con perfume,\ny mi copa rebosa. R/.\n\nTu bondad y tu misericordia me acompañan\ntodos los días de mi vida,\ny habitaré en la casa del Señor\npor años sin término. R/.",
+      "text": "Salmo 88, 2-3. 4-5. 27 y 29 R/. Cantaré eternamente tus misericordias, Señor.\nCantaré eternamente las misericordias del Señor,\nanunciaré tu fidelidad por todas las edades.\nPorque dijiste: «Tu misericordia es un edificio eterno»,\nmás que el cielo has afianzado tu fidelidad. R/.\n\n«Sellé una alianza con mí elegido,\njurando a David, mi siervo:\nTe fundaré un linaje perpetuo,\nedificaré tu trono para todas las edades». R/.\n\n«Él me invocará: “Tú eres mi padre,\nmi Dios, mi Roca salvadora”.\nLe mantendré eternamente mi favor,\ny mi alianza con él será estable. R/.",
       "ref": ""
     },
     "evangelio": {
-      "text": "Lectura del santo evangelio según san Mateo 25, 31-46\nEn aquel tiempo, dijo Jesús a sus discípulos:\n«Cuando venga en su gloria el Hijo del hombre, y todos los ángeles con él, se sentará en el trono de su gloria y serán reunidas ante él todas las naciones.\nÉl separará a unos de otros, como un pastor separa las ovejas de las cabras.\nY pondrá las ovejas a su derecha y las cabras a su izquierda. Entonces dirá el rey a los de su derecha:\n“Venid vosotros, benditos de mi Padre; heredad el reino preparado para vosotros desde la creación del mundo. Porque tuve hambre y me disteis de comer, tuve sed y me disteis de beber, fui forastero y me hospedasteis, estuve desnudo y me vestisteis, enfermo y me visitasteis, en la cárcel y vinisteis a verme”.\nEntonces los justos le contestarán:\n“Señor, ¿cuándo te vimos con hambre y te alimentamos, o con sed y te dimos de beber?; ¿cuándo te vimos forastero y te hospedamos, o desnudo y te vestimos?; ¿cuándo te vimos enfermo o en la cárcel y fuimos a verte?”.\nY el rey les dirá:\n“En verdad os digo que cada vez que lo hicisteis con uno de estos, mis hermanos más pequeños, conmigo lo hicisteis”.\nEntonces dirá a los de su izquierda:\n“Apartaos de mí, malditos, id al fuego eterno preparado para el diablo y sus ángeles. Porque tuve hambre y no me disteis de comer, tuve sed y no me disteis de beber, fui forastero y no me hospedasteis, estuve desnudo y no me vestisteis, enfermo y en la cárcel y no me visitasteis”. Entonces también estos contestarán:\n“Señor, ¿cuándo te vimos con hambre o con sed, o forastero o desnudo, o enfermo o en la cárcel, y no te asistimos?”.\nÉl les replicará:\n“En verdad os digo: lo que no hicisteis con uno de estos, los más pequeños, tampoco lo hicisteis conmigo”.\nY estos irán al castigo eterno y los justos a la vida eterna».",
+      "text": "Lectura del santo evangelio según san Lucas 1, 26-38\nEn aquel tiempo, el ángel Gabriel fue enviado por Dios a una ciudad de Galilea llamada Nazaret, a una virgen desposada con un hombre llamado José, de la casa de David; el nombre de la virgen era María.\nEl ángel, entrando en su presencia, dijo:\n«Alégrate, llena de gracia, el Señor está contigo».\nElla se turbó grandemente ante estas palabras y se preguntaba qué saludo era aquel.\nEl ángel le dijo:\n«No temas, María, porque has encontrado gracia ante Dios. Concebirás en tu vientre y darás a luz un hijo, y le pondrás por nombre Jesús. Será grande, se llamará Hijo del Altísimo, el Señor Dios le dará el trono de David, su padre; reinará sobre la casa de Jacob para siempre, y su reino no tendrá fin».\nY María dijo al ángel:\n«¿Cómo será eso, pues no conozco varón?».\nEl ángel le contestó:\n«El Espíritu Santo vendrá sobre ti, y la fuerza del Altísimo te cubrirá con su sombra; por eso el Santo que va a nacer será llamado Hijo de Dios. También tu pariente Isabel ha concebido un hijo en su vejez, y ya está de seis meses la que llamaban estéril, porque para Dios nada hay imposible».\nMaría contestó:\n«He aquí la esclava del Señor; hágase en mí según tu palabra».\nY el ángel se retiró.",
       "ref": ""
     }
   },
   "keywords": [
     {
-      "id": "1794740703651",
-      "text": "MISERICORDIA — reconocer a Jesús en el hermano y hacer visible el amor de Dios mediante nuestras acciones.",
-      "date": "2026-11-15T11:05:03.651Z"
+      "id": "1796988994774",
+      "text": "CONFIANZA Confiar no significa no tener miedo ni comprenderlo todo, sino abrir el corazón y permitir que Dios actúe en nuestra vida.",
+      "date": "2026-12-11T11:36:34.774Z"
     }
   ],
   "comments": [
     {
-      "id": "1794740571121",
-      "text": "Los Padres del Desierto enseñaban que para encontrar a Dios debemos aprender a mirar con atención nuestro propio corazón y descubrir su presencia en los demás. Este Evangelio nos revela algo fundamental: Dios no está solamente en la oración, en el templo o en los momentos de recogimiento; también está en el hermano que sufre y necesita de nosotros.\n\nA veces buscamos a Dios en grandes experiencias espirituales, mientras pasamos de largo ante las pequeñas necesidades de quienes tenemos cerca. Dar de comer, escuchar, acompañar, visitar o acoger son gestos que pueden parecer sencillos, pero en ellos se hace presente el amor de Dios.\n\nLa espiritualidad del desierto nos invita a vencer el egoísmo, la indiferencia y el juicio, para alcanzar un corazón compasivo. No se trata únicamente de hablar del amor de Dios, sino de hacerlo visible con nuestra vida.\n\nQuizá la verdadera pregunta no sea cuánto rezamos o cuánto sabemos de Dios, sino si somos capaces de reconocer a Jesús en la persona que hoy necesita nuestra ayuda.\n\nPorque, al final, el amor que hemos recibido de Dios se hace verdadero cuando somos capaces de entregarlo a los demás.",
-      "date": "2026-11-15T11:02:51.121Z"
+      "id": "1796988936112",
+      "text": "María nos enseña que la fe no consiste en tenerlo todo claro, sino en aprender a confiar en Dios incluso cuando no sabemos cómo será el camino.\n\nAnte el anuncio del ángel, María siente turbación, pregunta y busca comprender. No oculta sus dudas, pero tampoco deja que el miedo tenga la última palabra. Escucha, acoge y se abandona a la acción del Espíritu Santo.\n\nLos Padres del Desierto nos recuerdan la importancia del silencio interior para escuchar a Dios y no dejarnos dominar por nuestros pensamientos y temores.\n\nMaría no intenta controlar lo que va a suceder; se pone en manos de Dios. Su «hágase» es una respuesta de amor y confianza. Nos invita a dejar que Dios también pueda hacer su obra en nuestra vida.",
+      "date": "2026-12-11T11:35:36.112Z"
     }
   ],
   "conclusions": [],
@@ -564,10 +588,21 @@
       "emotionSummary": "",
       "spiritSummary": "",
       "archivedAt": "2026-11-15T10:55:49.658Z"
+    },
+    "2026-12-09": {
+      "keywords": [
+        "MISERICORDIA — reconocer a Jesús en el hermano y hacer visible el amor de Dios mediante nuestras acciones."
+      ],
+      "comments": [
+        "Los Padres del Desierto enseñaban que para encontrar a Dios debemos aprender a mirar con atención nuestro propio corazón y descubrir su presencia en los demás. Este Evangelio nos revela algo fundamental: Dios no está solamente en la oración, en el templo o en los momentos de recogimiento; también está en el hermano que sufre y necesita de nosotros.\n\nA veces buscamos a Dios en grandes experiencias espirituales, mientras pasamos de largo ante las pequeñas necesidades de quienes tenemos cerca. Dar de comer, escuchar, acompañar, visitar o acoger son gestos que pueden parecer sencillos, pero en ellos se hace presente el amor de Dios.\n\nLa espiritualidad del desierto nos invita a vencer el egoísmo, la indiferencia y el juicio, para alcanzar un corazón compasivo. No se trata únicamente de hablar del amor de Dios, sino de hacerlo visible con nuestra vida.\n\nQuizá la verdadera pregunta no sea cuánto rezamos o cuánto sabemos de Dios, sino si somos capaces de reconocer a Jesús en la persona que hoy necesita nuestra ayuda.\n\nPorque, al final, el amor que hemos recibido de Dios se hace verdadero cuando somos capaces de entregarlo a los demás."
+      ],
+      "emotionSummary": "",
+      "spiritSummary": "",
+      "archivedAt": "2026-12-11T11:29:39.375Z"
     }
   },
   "calNotes": {},
-  "preguntaVital": "¿Soy capaz de reconocer a Jesús en las personas que sufren y necesitan mi ayuda? // \n¿Cuántas veces paso de largo ante las necesidades de alguien porque estoy demasiado ocupado con mis propias cosas?",
+  "preguntaVital": "1. ¿Qué situaciones de mi vida me cuesta poner en manos de Dios porque necesito tenerlo todo controlado?\n2. ¿Soy capaz de escuchar a Dios en medio de mis dudas y miedos, como hizo María?",
   "meetLink": "",
   "orTextos": [
     "Veni Creator\n\nVen, Espíritu Creador,\nvisita las almas de tus fieles\nllena con tu divina gracia,\nlos corazones que creaste.\n\nTú, a quien llamamos Paráclito,\ndon de Dios Altísimo,\nfuente viva, fuego,\ncaridad y espiritual unción.\n\nTú derramas sobre nosotros los siete dones;\ntú, dedo de la diestra del Padre; \nTú, fiel promesa del Padre;\nque inspiras nuestras palabras.\n\nIlumina nuestros sentidos;\ninfunde tu amor en nuestros corazones;\ny, con tu perpetuo auxilio,\nfortalece la debilidad de nuestro cuerpo.\n\nAleja de nosotros al enemigo,\ndanos pronto la paz,\nsé nuestro director y nuestro guía,\npara que evitemos todo mal.\n\nPor ti conozcamos al Padre,\nal Hijo revélanos también;\nCreamos en ti, su Espíritu,\npor los siglos de los siglos.",
@@ -605,15 +640,15 @@
   "asistencia": {},
   "liturgy": {
     "gospel": {
-      "ref": "Jn 14,1-12",
-      "title": "Yo soy el camino, la verdad y la vida",
-      "text": "Jesús dijo: «No se turbe vuestro corazón. Creéis en Dios: creed también en mí. En la casa de mi Padre hay muchas moradas. Voy a prepararos un lugar. Yo soy el camino, la verdad y la vida.»"
+      "ref": "Jn 6,51-58",
+      "title": "El pan de vida",
+      "text": "Jesús dijo: «Yo soy el pan vivo que ha bajado del cielo; el que coma de este pan vivirá para siempre. El que come mi carne y bebe mi sangre tiene vida eterna, y yo lo resucitaré en el último día. Mi carne es verdadera comida y mi sangre verdadera bebida.»"
     },
     "psalm": {
-      "ref": "Sal 33",
-      "antiphon": "Gustad y ved qué bueno es el Señor.",
-      "text": "Bendigo al Señor en todo momento,\nsu alabanza está siempre en mi boca."
+      "ref": "Sal 22",
+      "antiphon": "El Señor es mi pastor, nada me falta.",
+      "text": "El Señor es mi pastor, nada me falta:\nen verdes praderas me hace recostar."
     },
-    "sunday": "2026-11-14T23:00:00.000Z"
+    "sunday": "2026-12-12T23:00:00.000Z"
   }
 }
